@@ -1,0 +1,12 @@
+# HTTPS endpoint of your website API
+api-url: "https://your-domain.example/api_bridge.php"
+
+# Use a long random token. Keep it private and do not commit it to GitHub.
+bridge-token: "CHANGE_ME_TO_A_LONG_RANDOM_SECRET"
+
+# Polling interval (seconds). Minimum is 5 seconds.
+check-interval-seconds: 5
+
+# Only these harmless console commands are accepted from the website.
+# The command name is checked against a hard-coded allowlist in the plugin.
+# Supported: say, list, tps

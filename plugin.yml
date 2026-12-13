@@ -1,0 +1,6 @@
+name: CarvixBridge
+version: 1.0.0
+main: je.carvix.bridge.CarvixBridge
+api-version: '1.21.11'
+author: Carvix
+description: Secure HTTPS metrics bridge for Carvix servers

@@ -1,8 +1,8 @@
 # HTTPS endpoint of your website API
-api-url: "https://panels.site.je/index.php"
+api-url: "https://minepanels.dpdns.org/index.php?api=1"
 
 # Use a long random token. Keep it private and do not commit it to GitHub.
-bridge-token: "a47d5b40965ad1f088514a815515a039"
+bridge-token: "18e8d220d78b538b8b93843726c31f2d"
 
 # Polling interval (seconds). Minimum is 5 seconds.
 check-interval-seconds: 5
